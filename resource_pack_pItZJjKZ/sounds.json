@@ -1,0 +1,18 @@
+{
+    "entity_sounds": {
+        "entities": {
+            "emoemcgouxshwmf:grizzly_bear": {
+                "volume": 1.0,
+                "pitch": [
+                    0.9,
+                    1.1
+                ],
+                "events": {
+                    "ambient": "mob.grizzly_bear.idle",
+                    "hurt": "mob.grizzly_bear.hurt",
+                    "death": "mob.grizzly_bear.death"
+                }
+            }
+        }
+    }
+}

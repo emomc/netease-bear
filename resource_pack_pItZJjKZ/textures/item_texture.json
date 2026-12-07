@@ -1,0 +1,9 @@
+{
+    "resource_pack_name": "alexs_mobs_grizzly_bear",
+    "texture_name": "atlas.items",
+    "texture_data": {
+        "bear_fur": {
+            "textures": "textures/items/bear_fur"
+        }
+    }
+}

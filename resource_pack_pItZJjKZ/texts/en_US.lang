@@ -1,0 +1,6 @@
+entity.emoemcgouxshwmf:grizzly_bear.name=Grizzly Bear
+item.spawn_egg.entity.emoemcgouxshwmf:grizzly_bear.name=Grizzly Bear Spawn Egg
+item.emoemcgouxshwmf:bear_fur.name=Bear Fur
+action.interact.grizzly_bear.add_snow=Cover with Snow
+action.interact.grizzly_bear.remove_snow=Brush off Snow
+action.interact.grizzly_bear.give_honey=Give Honey

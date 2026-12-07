@@ -1,0 +1,35 @@
+{
+    "format_version": "1.8.0",
+    "render_controllers": {
+        "controller.render.grizzly_bear": {
+            "arrays": {
+                "textures": {
+                    "Array.skins": [
+                        "Texture.default",
+                        "Texture.snowy"
+                    ]
+                }
+            },
+            "geometry": "Geometry.default",
+            "materials": [
+                {
+                    "*": "Material.default"
+                }
+            ],
+            "textures": [
+                "Array.skins[query.variant]"
+            ]
+        },
+        "controller.render.grizzly_bear_honey": {
+            "geometry": "Geometry.default",
+            "materials": [
+                {
+                    "*": "Material.honey"
+                }
+            ],
+            "textures": [
+                "Texture.honey"
+            ]
+        }
+    }
+}

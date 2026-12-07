@@ -1,0 +1,6 @@
+entity.emoemcgouxshwmf:grizzly_bear.name=灰熊
+item.spawn_egg.entity.emoemcgouxshwmf:grizzly_bear.name=灰熊生成蛋
+item.emoemcgouxshwmf:bear_fur.name=熊皮
+action.interact.grizzly_bear.add_snow=覆盖积雪
+action.interact.grizzly_bear.remove_snow=铲除积雪
+action.interact.grizzly_bear.give_honey=喂食蜂蜜

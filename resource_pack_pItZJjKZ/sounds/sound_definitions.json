@@ -1,0 +1,29 @@
+{
+    "format_version": "1.14.0",
+    "sound_definitions": {
+        "mob.grizzly_bear.idle": {
+            "category": "neutral",
+            "sounds": [
+                "sounds/mob/grizzly_bear/idle_0",
+                "sounds/mob/grizzly_bear/idle_1",
+                "sounds/mob/grizzly_bear/idle_2",
+                "sounds/mob/grizzly_bear/idle_3"
+            ]
+        },
+        "mob.grizzly_bear.hurt": {
+            "category": "neutral",
+            "sounds": [
+                "sounds/mob/grizzly_bear/hurt_0",
+                "sounds/mob/grizzly_bear/hurt_1",
+                "sounds/mob/grizzly_bear/hurt_2"
+            ]
+        },
+        "mob.grizzly_bear.death": {
+            "category": "neutral",
+            "sounds": [
+                "sounds/mob/grizzly_bear/death_0",
+                "sounds/mob/grizzly_bear/death_1"
+            ]
+        }
+    }
+}
